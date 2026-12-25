@@ -310,7 +310,7 @@ class DatabricksAPIClient:
                 external_id=g["externalId"]
             )
             else:
-                members = DatabricksAPIClient.get_members(g["id"], dbx_groups)
+                members = self.get_members(g["id"], dbx_groups)
 
                 group = DatabricksGroup(
                     id=g["id"],
